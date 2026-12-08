@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+core.*
+
+# Data, caches and weights are downloaded separately (see README).
+*.npz
+*.npy
+*.h5
+*.pth
+*.safetensors
+*.tar
+*.tar.gz
+*.zip
+
+# detector outputs written by dataprep/questions/hidden_detect.py
+dataprep/data/f7_detections/

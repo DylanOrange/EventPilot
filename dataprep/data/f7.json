@@ -1,0 +1,8 @@
+{"description": "F7 settings fitted on the train split, and the split of each sequence used to pick the frames that receive a No region. rgb: a target counts as hard to see when the mean or the standard deviation of its gray RGB crop is at or below these values (20th percentiles of all train targets). event_density: events per pixel in the target's event box over the last 50 ms (25th percentile over train targets missed by the detector, at least 0.01). test_sequences: the PEOD sequences of the benchmark test split (four of PEOD's test_normal sequences are in the train split) and the DSEC sequences held out for test.",
+ "rgb": {"peod": {"mean": 5.714097340333654, "contrast": 10.941653911653253},
+         "dsec": {"mean": 25.862599360305293, "contrast": 17.285529488089068},
+         "m3ed": {"mean": 30.08516268826371, "contrast": 15.888254866911716}},
+ "event_density": {"peod": 0.5210277819248912, "dsec": 0.9949478900789033, "m3ed": 0.7576892038776882},
+ "test_sequences": {
+  "peod": ["sequence_001_test", "sequence_002_test", "sequence_003_test", "sequence_004_test", "sequence_005_test", "sequence_006_test", "sequence_007_test", "sequence_008_test", "sequence_009_test", "sequence_010_test", "sequence_011_test", "sequence_012_test", "sequence_013_test", "sequence_016_test", "sequence_017_test", "sequence_018_test", "sequence_020_test", "sequence_022_test", "sequence_024_test"],
+  "dsec": ["zurich_city_01_e", "zurich_city_02_d", "zurich_city_05_b", "zurich_city_09_c", "zurich_city_09_e", "zurich_city_10_a", "zurich_city_11_c"]}}

@@ -1,0 +1,20 @@
+# EventPilot planner: events and RGB frames with a waypoint head.
+rgb: true
+plan_head: true
+train_dir: planning/train
+steps: 6250
+warmup_steps: 250
+batch_size: 64
+samples_per_gpu: 2
+lora_rank: 64
+lora_alpha: 128
+lr: {lora: 2.0e-4, rvt: 6.0e-5, fusion: 4.0e-4}
+weight_decay: 0.01
+rgb_degradation_probability: 0.3
+no_ego_probability: 0.5
+plan_loss_weights: [0.5, 0.5]
+image_max_side: 768
+gradient_checkpointing: false
+loader_workers: 10
+save_every: 1250
+seed: 0

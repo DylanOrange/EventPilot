@@ -1,0 +1,31 @@
+{
+  "note": "The 24 DDD20 recordings and their split (whole recordings; the test recordings cover day and night, freeway, highway and street).",
+  "train": [
+    "rec1502337436",
+    "rec1501994881",
+    "rec1502336427",
+    "rec1501650719",
+    "rec1502338023",
+    "rec1498946027",
+    "rec1500314184",
+    "rec1499533882",
+    "rec1498949617",
+    "rec1499025222",
+    "rec1500215505",
+    "rec1499275182",
+    "rec1499657850",
+    "rec1500383971",
+    "rec1501953155",
+    "rec1501614399",
+    "rec1500220388",
+    "rec1501349894",
+    "rec1502825681"
+  ],
+  "test": [
+    "rec1502338983",
+    "rec1502339743",
+    "rec1500329649",
+    "rec1501288723",
+    "rec1502241196"
+  ]
+}

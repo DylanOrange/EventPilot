@@ -1,0 +1,20 @@
+{
+  "note": "PEOD sequences left out because their event files are broken; the other 118 are converted.",
+  "sequences": [
+    {
+      "split": "test_normal",
+      "sequence": "sequence_019_test",
+      "reason": "DAT payload has 7-byte incomplete final record"
+    },
+    {
+      "split": "train",
+      "sequence": "sequence_024",
+      "reason": "DAT incomplete record and event coverage ends 3.923043 s before last RGB"
+    },
+    {
+      "split": "train",
+      "sequence": "sequence_025",
+      "reason": "DAT only 1 MiB; event prefix ends before first RGB"
+    }
+  ]
+}

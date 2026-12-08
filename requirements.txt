@@ -1,0 +1,15 @@
+# Environment of the paper: Python 3.11, CUDA 12.8.
+torch
+torchvision
+transformers==5.5.0
+peft==0.19.1
+accelerate==1.14.0
+flash-attn==2.8.3.post1
+flash-linear-attention==0.4.2
+causal-conv1d==1.5.2
+numpy==1.26.4
+h5py==3.16.0
+hdf5plugin==7.0.0
+pillow==11.3.0
+scipy
+pyyaml
